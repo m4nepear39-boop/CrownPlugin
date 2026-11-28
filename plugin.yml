@@ -1,0 +1,19 @@
+name: CrownPlugin
+version: 1.0.0
+main: com.crescent.crown.CrownPlugin
+api-version: "1.21"
+description: Unbreakable glowing crown that steals kills
+commands:
+  kills:
+    description: Check how many kills you have
+    usage: /kills [player]
+    permission: crown.kills
+  crown:
+    description: Crown admin command
+    usage: /crown give [player]
+    permission: crown.admin
+permissions:
+  crown.kills:
+    default: true
+  crown.admin:
+    default: op
