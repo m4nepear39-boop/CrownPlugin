@@ -1,0 +1,6 @@
+# true  = use the crown icon from the resource pack in the nametag
+# false = use a plain text crown symbol instead (works without the pack)
+use-pack-icon: true
+
+# Tell the killer / victim in chat when kills are stolen
+messages: true
